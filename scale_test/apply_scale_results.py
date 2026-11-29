@@ -7,7 +7,7 @@ Writes  scale_summary.csv               median seconds per item, per version / e
         ../timing/time_inputs_measured.csv  copy of the inputs with measured rows replaced
 Then run: python ../timing/time_model.py ../timing/time_inputs_measured.csv
 
-Rules (state them in your report):
+Rules used in the report:
 - LAYOUT is scale-independent work (measure + mark one position): model seconds are used directly.
 - FIT-UP depends on part size and weight, so model times are NOT used directly. The measured B/A ratio
   per joint group is applied to the full-size A value: B_full = A_full x (B_model / A_model).
