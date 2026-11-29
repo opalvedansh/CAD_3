@@ -1,0 +1,5 @@
+symbol,"JIS Z 3021 System B, in words"
+W1,"Fillet triangle BELOW the reference line (arrow side), '4' left of it (leg length), no length = full seam, tail '135'"
+W2,As W1 plus all-around circle at the arrow/reference-line corner (全周)
+W3,"Fillet below the line, '3' left of it, all-around circle, tail '135'"
+W4,"Flare-bevel symbol (straight leg + arc) BELOW the line, arrow pointing at the member with the corner radius (the leg for J1-J16, the top rail for J17-J20), flush-contour bar under the symbol (fill flush), tail '135'"

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# results written by the scale test (keep the templates)
+scale_test/scale_summary.csv
+timing/time_inputs_measured.csv
+.DS_Store

@@ -1,0 +1,8 @@
+id,description,section,qty,length_mm,kg_each,kg_total
+L1-L4,"Leg (one part no., 4 off)",□75x75x3.2,4,876.0,6.14076,24.56304
+RT1-RT2,"Top long rail, front/back (one part no.)",□75x75x3.2,2,1050.0,7.3605,14.721
+RL1-RL2,"Lower long rail, front/back (one part no.)",□75x75x3.2,2,1050.0,7.3605,14.721
+S1-S4,"Short rail, top + lower (one part no., 4 off)",□75x75x3.2,4,650.0,4.5565,18.226
+C1-C2,Top cross member at x=-/+300 (one part no.),□75x75x3.2,2,650.0,4.5565,9.113
+D1,"Back X-brace, continuous (optional)",○27.2x2.3,1,1203.4300976791299,1.6996816334701332,1.6996816334701332
+D2,"Back X-brace, half, saddle-cut onto D1 (2 identical, optional)",○27.2x2.3,2,601.7150488395649,0.8498408167350666,1.6996816334701332

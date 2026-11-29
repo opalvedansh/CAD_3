@@ -1,0 +1,24 @@
+input,base,saving -30% (min/frame @5),payback -30%,saving +30% (min/frame @5),payback +30%,swing
+A rail_leg fit,6.0,181.3,1,238.9,1,57.599999999999994
+A rail_leg layout,4.0,190.9,1,229.3,1,38.400000000000006
+A fixture fixture_build,240.0,195.7,1,224.5,1,28.80000000000001
+B fixture extra_cad,180.0,220.9,1,199.3,1,21.599999999999994
+A finish correct,30.0,201.1,1,219.1,1,18.0
+A c_rail fit,6.0,202.9,1,217.3,1,14.400000000000006
+B rail_leg fit,1.5,217.3,1,202.9,1,14.400000000000006
+A c_rail layout,4.0,205.3,1,214.9,1,9.599999999999994
+A finish inspect,15.0,205.6,1,214.6,1,9.0
+A pads layout,3.0,206.5,1,213.7,1,7.199999999999989
+B finish correct,10.0,213.1,1,207.1,1,6.0
+B finish inspect,10.0,213.1,1,207.1,1,6.0
+B fixture fixture_build,30.0,211.9,1,208.3,1,3.5999999999999943
+B fixture test_coupon,30.0,211.9,1,208.3,1,3.5999999999999943
+B c_rail fit,1.0,211.3,1,208.9,1,2.4000000000000057
+AB weld dep_rate_kg_h,3.0,210.6,1,209.9,1,0.6999999999999886
+A+B pads fit,1.0,210.1,1,210.1,1,0.0
+A+B c_rail tack,2.0,210.1,1,210.1,1,0.0
+A+B rail_leg tack,2.0,210.1,1,210.1,1,0.0
+A+B pads tack,1.0,210.1,1,210.1,1,0.0
+A+B weld seam_handling,0.5,210.1,1,210.1,1,0.0
+A+B caps_feet fit,1.0,210.1,1,210.1,1,0.0
+A+B caps_feet tack,1.0,210.1,1,210.1,1,0.0

@@ -1,0 +1,7 @@
+part,name,qty,body_mm,tab_len_mm,tabs_per_end,laser features,overall_mm,kg_each
+L,Leg,4,876.0,0.0,0,"2 hook notches at top, 4 closed slots (2 datum, 2 floating), etched 'TOP' + part no.",876.0,6.14076
+RT,Top long rail (hook),2,1049.5,4.0,1,"4 open-top C slots in inner face, etched 'IN' arrow",1057.5,7.413075
+ST,Top short rail (hook),2,649.5,4.0,1,etched 'IN' arrow,657.5,4.609075
+RL,Lower long rail,2,1050.0,3.7,2,etched 'IN' arrow,1057.4,7.412374000000001
+SL,Lower short rail,2,650.0,3.7,2,etched 'IN' arrow,657.4,4.6083739999999995
+C,Top cross member (drop-in),2,649.0,4.2,2,etched pad outlines + centre crosses on top face,657.4,4.6083739999999995

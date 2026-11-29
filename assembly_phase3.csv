@@ -1,0 +1,27 @@
+version,step,stage,parts,into_onto,joints,held_by,temporary_aid,check,tack_now
+B,1,"Front ladder (flat, outer front face on table)",L1,table,-,table (gravity),-,TOP mark toward one end,
+B,2,Front ladder,RL1,L1 lower slots,J9,L1 slots + table,-,IN arrow up,
+B,3,Front ladder,L2,RL1 right-end tabs (slide on),J10,RL1 tabs + table,soft mallet,2-tab closure,
+B,4,Front ladder,RT1,L1+L2 hook notches (slide in from leg-top end),"J1,J2",notches + table,1 magnet (hook not loaded by gravity when flat),IN arrow (C slots) up,
+B,5,Front ladder,-,-,-,-,ratchet strap across L1-L2 at RL1 height,"diagonals equal (+/-1 mm, ASSUMPTION); faces flush on table","J9,J10,J1,J2"
+B,6,"Back ladder (flat, outer back face on table)",L4,table,-,table,-,TOP mark,
+B,7,Back ladder,RL2,L4 lower slots,J12,L4 slots + table,-,IN arrow up,
+B,8,Back ladder,L3,RL2 tabs (slide on),J11,RL2 tabs + table,soft mallet,2-tab closure,
+B,9,Back ladder,RT2,L4+L3 hook notches,"J4,J3",notches + table,1 magnet,IN arrow (C slots) up,
+B,10,Back ladder,-,-,-,-,ratchet strap at RL2 height,diagonals +/-1 mm,"J11,J12,J3,J4"
+B,11,Box (upright),Front ladder,"table, standing",-,2 props,2 magnetic welding squares / props,plumb,
+B,12,Box,"SL1, SL2",L1/L2 +Y-face lower slots,"J13,J15",front slots + far ends on blocks,2 blocks 138 mm (tube offcuts cut on the laser),IN arrows inward,
+B,13,Box,Back ladder,"SL1/SL2 back tabs (slide on, 4 tabs at once)","J14,J16",SL tabs + props,"2 props, soft mallet",hardest step: lead-in chamfers do the work,
+B,14,Box,-,-,-,-,ratchet strap round all 4 legs at lower-rail height,8 lower shoulders seated,
+B,15,Box,"ST1, ST2","hook notches, dropped in from above","J5,J6,J7,J8",gravity in notches,-,IN arrows inward,
+B,16,Box,"C1, C2","RT1/RT2 open-top slots, dropped in; push against RT1","J17,J18,J19,J20",gravity in slots,-,tops flush (straight edge),
+B,17,Box,-,-,-,-,strap still on,"top + lower plan diagonals +/-1 mm, legs plumb","J13,J14,J15,J16,J5,J6,J7,J8,J17,J18,J19,J20"
+B,18,Box,CAP1-CAP4,leg tops,J25-J28,gravity,-,edges flush,J25-J28
+B,19,Box,PAD1-PAD4,etched outlines on C tops,J29-J32,gravity,-,inside etched outline,J29-J32
+B,20,Box (upside down),FP1-FP4,leg bottom ends,J21-J24,gravity,2 people or crane to flip (~88 kg),+/-2 by eye,J21-J24
+A,1,Fixture,-,-,-,-,"build/set weld-table jig: stops at 4 leg positions, height blocks for lower rails",check jig square,
+A,2,Layout,"L1-L4, RT, C",-,-,-,"scribe lower-rail height (8 marks), C positions (4), pad outlines (4)",tape + square,
+A,3,Ladders,"L1,L2,RL1,RT1 / L4,L3,RL2,RT2",jig stops,"J1-J4,J9-J12",clamps at every joint,clamps + jig,square each corner,"J1-J4,J9-J12"
+A,4,Box,"SL1,SL2,ST1,ST2",jig,"J5-J8,J13-J16",clamps,clamps + jig,square + diagonals,"J5-J8,J13-J16"
+A,5,Box,"C1,C2",scribed marks,J17-J20,clamps,clamps,"measure position, flush with straight edge",J17-J20
+A,6,Plates,"CAP, PAD, FP",marks,J21-J32,gravity / clamps,-,measure,J21-J32

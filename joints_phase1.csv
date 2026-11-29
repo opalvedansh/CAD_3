@@ -1,0 +1,39 @@
+joint,part_a,part_b,description
+J1,RT1,L1,top rail end -> leg face (leg top)
+J2,RT1,L2,top rail end -> leg face (leg top)
+J3,RT2,L3,top rail end -> leg face (leg top)
+J4,RT2,L4,top rail end -> leg face (leg top)
+J5,S1,L1,top rail end -> leg face (leg top)
+J6,S1,L4,top rail end -> leg face (leg top)
+J7,S2,L2,top rail end -> leg face (leg top)
+J8,S2,L3,top rail end -> leg face (leg top)
+J9,RL1,L1,lower rail end -> leg face
+J10,RL1,L2,lower rail end -> leg face
+J11,RL2,L3,lower rail end -> leg face
+J12,RL2,L4,lower rail end -> leg face
+J13,S3,L1,lower rail end -> leg face
+J14,S3,L4,lower rail end -> leg face
+J15,S4,L2,lower rail end -> leg face
+J16,S4,L3,lower rail end -> leg face
+J17,C1,RT1,cross member end -> top rail inner face
+J18,C1,RT2,cross member end -> top rail inner face
+J19,C2,RT1,cross member end -> top rail inner face
+J20,C2,RT2,cross member end -> top rail inner face
+J21,FP1,L1,foot plate -> leg bottom
+J22,FP2,L2,foot plate -> leg bottom
+J23,FP3,L3,foot plate -> leg bottom
+J24,FP4,L4,foot plate -> leg bottom
+J25,CAP1,L1,cap plate -> leg top
+J26,CAP2,L2,cap plate -> leg top
+J27,CAP3,L3,cap plate -> leg top
+J28,CAP4,L4,cap plate -> leg top
+J29,PAD1,C1,pad -> cross member top
+J30,PAD2,C1,pad -> cross member top
+J31,PAD3,C2,pad -> cross member top
+J32,PAD4,C2,pad -> cross member top
+J33,D1,RL2,brace end -> lower rail (optional)
+J34,D1,RT2,brace end -> top rail (optional)
+J35,D2a,RL2,brace end -> lower rail (optional)
+J36,D2b,RT2,brace end -> top rail (optional)
+J37,D2a,D1,saddle joint at crossing (optional)
+J38,D2b,D1,saddle joint at crossing (optional)

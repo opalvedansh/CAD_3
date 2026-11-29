@@ -1,0 +1,6 @@
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+PyNiteFEA>=3.2,<4
+cadquery>=2.4
+ezdxf>=1.1

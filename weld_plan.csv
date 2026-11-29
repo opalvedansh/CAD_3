@@ -1,0 +1,11 @@
+group,n_joints,seam,type,jis,seams_per_joint,len_per_seam_mm,position,seams_total,length_mm,area_mm2,metal_g_B,metal_g_A,arc_min_B,arc_min_A
+J1-J8 top rail ends,8,bottom wall on leg face,fillet z4,W1,1,62.2,horizontal-overhead upright -> weld with frame inverted,8,497.6,8.0,35.936671999999994,39.5303392,0.71873344,0.790606784
+J1-J8 top rail ends,8,two side seams on the leg's corner radius,flare-bevel,W4,2,62.2,vertical,16,995.2,8.79009122724052,78.97165632085499,86.8688219529405,1.5794331264170998,1.7373764390588098
+J1-J8 top rail ends,8,top seam,(made by cap weld J25-J28),-,0,0.0,covered by cap fillet onto rail top,0,0.0,0.0,0.0,0.0,0.0,0.0
+J9-J16 lower rail ends,8,top + bottom walls on leg face,fillet z4,W1,2,62.2,horizontal / inverted,16,995.2,8.0,71.87334399999999,79.0606784,1.43746688,1.581213568
+J9-J16 lower rail ends,8,two side seams on the leg's corner radius,flare-bevel,W4,2,62.2,vertical,16,995.2,8.79009122724052,78.97165632085499,86.8688219529405,1.5794331264170998,1.7373764390588098
+J17-J20 cross-member ends,4,two side walls on rail inner face,fillet z4,W1,2,62.2,vertical,8,497.6,8.0,35.936671999999994,39.5303392,0.71873344,0.790606784
+J17-J20 cross-member ends,4,top + bottom walls on rail's corner radius (top one also fills the drop-in bite),flare-bevel,W4,2,62.2,flat (top) / overhead (bottom),8,497.6,8.79009122724052,39.485828160427495,43.43441097647025,0.7897165632085499,0.8686882195294049
+J21-J24 foot plates,4,leg perimeter on plate,fillet z4,W2,1,289.01238596594936,flat with frame inverted,4,1156.0495438637975,8.0,83.48989805784345,91.8388878636278,1.669797961156869,1.836777757272556
+J25-J28 caps,4,cap perimeter (R6.4 corners),fillet z3,W3,1,289.01238596594936,flat,4,1156.0495438637975,4.5,46.96306765753694,51.659374423290636,0.9392613531507387,1.0331874884658128
+J29-J32 pads,4,2 transverse fillets on C top + 2 under the overhang onto C side walls,fillet z4,W2,1,324.4,flat + overhead (invert for the overhang fillets),4,1297.6,8.0,93.71267199999998,103.08393919999999,1.8742534399999997,2.0616787839999997

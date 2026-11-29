@@ -1,0 +1,2 @@
+Version B: 26 parts, 91.1 kg, overlaps > 0.5 mm3: 0
+Version A: 26 parts, 91.2 kg, overlaps > 0.5 mm3: 0
